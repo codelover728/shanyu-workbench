@@ -1,0 +1,6 @@
+{
+  "name":"山屿工作台 OS", "short_name":"山屿", "lang":"zh-CN",
+  "start_url":"./", "scope":"./", "display":"standalone",
+  "background_color":"#e3f2e5", "theme_color":"#25855a",
+  "icons":[{"src":"./assets/peak.svg","type":"image/svg+xml","sizes":"any"}]
+}
